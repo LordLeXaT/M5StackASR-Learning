@@ -73,8 +73,9 @@ network, never scans and stores no credentials.
 1. Open the web UI. The status panel shows: module present, wake word
    registered, slots used x/8, free slots.
 2. Press **Learn wake word** — the LCD shows *Prompt playing...*, then
-   **SPEAK NOW** in yellow: say your wake word clearly. The module plays
-   prompts and beeps; the event log shows each step
+   **SPEAK NOW** in yellow: say your wake word clearly. The module stays
+   **silent** while learning — that is what keeps it language neutral — so
+   the LCD and the event log are your only cues. The log shows each step
    (success / too short / conflict / retry).
 3. Press **Learn** on slot1 … slot8 to assign one command word per slot.
 4. **Delete all learned entries** wipes wake word and slots;
@@ -96,6 +97,10 @@ network, never scans and stores no credentials.
   networks only.
 - **Learning always fails with "too short"** — speak a bit longer and
   louder, ~30 cm from the module microphone.
+- **First command after the wake word is ignored** — after saying "I'm here"
+  the module switches from its wake model to its command model and discards
+  anything heard during that switch. Wait about a second after the answer,
+  then give the command.
 - **"Word in use"** — the module rejects words that clash with its
   built-in commands; pick a different word.
 - **Nothing on the LCD** — reflash; the status screen is drawn in `setup()`
