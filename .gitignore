@@ -1,0 +1,14 @@
+# PlatformIO build artefacts
+.pio/
+.pioenvs
+.piolib
+.vscode/
+
+# Operating system noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor backups
+*.bak
+*~
