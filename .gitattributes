@@ -1,0 +1,5 @@
+﻿# Keep line endings stable across machines.
+* text=auto eol=lf
+*.bin binary
+*.exe binary
+*.png binary
